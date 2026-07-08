@@ -1,0 +1,27 @@
+Feature: Electronics Media Automation # features/electronics_media.feature:1
+
+  Scenario: BO - Full Electronics Media Flow                        # features/electronics_media.feature:3
+    Given I open Chrome browser                                     # features/steps/electronics_steps.py:851
+    And I go to "https://stag.secuodsoft.com/inpr/"                 # features/steps/electronics_steps.py:862
+    And I wait for page to load                                     # features/steps/electronics_steps.py:872
+    When I show popup for "SELECT LOGIN TYPE" from Excel            # features/steps/electronics_steps.py:880
+    And I select login data from Excel                              # features/steps/electronics_steps.py:926
+    And I solve the captcha                                         # features/steps/electronics_steps.py:987
+    And I click login from Excel                                    # features/steps/electronics_steps.py:991
+    Then I should see "Electronic Media" on the page                # features/steps/electronics_steps.py:2127
+    When I click "New Request" from Excel                           # features/steps/electronics_steps.py:1023
+    When I show popup for "SELECT REQUESTING DEPARTMENT" from Excel # features/steps/electronics_steps.py:880
+    When I check if payment popup is needed                         # features/steps/electronics_steps.py:902
+    And I fill electronics form from Excel                          # features/steps/electronics_steps.py:1040
+    And I click "Add" from Excel                                    # features/steps/electronics_steps.py:1323
+    And I click "Save" from Excel                                   # features/steps/electronics_steps.py:1423
+    Then I should see "Electronic Media Request Added Successfully" # features/steps/electronics_steps.py:2132
+    When I click eye button from Excel                              # features/steps/electronics_steps.py:1467
+    And I add channels from Excel                                   # features/steps/electronics_steps.py:1516
+    And I create media plan from Excel                              # features/steps/electronics_steps.py:1581
+    And I create release order from Excel                           # features/steps/electronics_steps.py:1759
+    And I approve release order from Excel                          # features/steps/electronics_steps.py:1882
+    And I assign agency from Excel                                  # features/steps/electronics_steps.py:2013
+    And I logout from Excel                                         # features/steps/electronics_steps.py:2099
+    Then I should be on login page                                  # features/steps/electronics_steps.py:2162
+
