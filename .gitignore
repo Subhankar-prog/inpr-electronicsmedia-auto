@@ -1,0 +1,7 @@
+test_data/test_data/inpr_electronics_test_data_bkp.xlsx/
+__pycache__/
+*.pyc
+.env
+step.bkp
+create_excel
+debug.py
